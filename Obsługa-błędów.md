@@ -1,0 +1,1 @@
+Do obsługi błędów służy komponent `ErrorBoundry`, który znajduje się w `helpers/ErrorBoundry`. W przypadku błędu napotkanego przez przeglądarkę zostaje wyświetlony komponent `ErrorPage` informujący użytkownika, że coś poszło nie tak.
